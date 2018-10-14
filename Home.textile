@@ -5,6 +5,9 @@ To Login into the machine run "vagrant ssh"
 To Destroy the machine run "vagrant destroy" 
 
 **STEP2** -Update the vagrant file
-     Change box type to Centos 7. (The Vagrant file needs to be like this)
+     Change box type to Centos 7 edit the default Vagrantfile:  
+* %s/.*#.*\n//g (delete all of the commants)
+* Change the to be like config.vm.box = "centos/7"
+    (The Vagrant file needs to be like this)
      Run the machine.
      Login into the machine and check it out.
