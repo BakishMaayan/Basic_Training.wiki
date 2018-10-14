@@ -9,6 +9,6 @@ To Destroy the machine run "vagrant destroy"
      Change box type to Centos 7 edit the default Vagrantfile:  
 * %s/.*#.*\n//g (delete all of the commants)
 * Change the config.vm.box section to be like config.vm.box = "centos/7"
-    (The Vagrant file needs to be like this)
+    ("centos/7_vagrantfile":https://github.com/BakishMaayan/Basic_Training/blob/master/Vagrant_Single_machine/substep2/Vagrantfile)
      Run the machine.
      Login into the machine and check it out.
