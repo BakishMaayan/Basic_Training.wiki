@@ -1,4 +1,4 @@
-**Welcome to the Basic_Training wiki!** /n
+**Welcome to the Basic_Training wiki!** \n
 **STEP1** - Vagrant - Single machine /n
      To run the default vagrant machine run "vagrant init" -> this will create a default Vagrantfile in your current directory. /n
      To Login into the machine run "vagrant ssh" /n
