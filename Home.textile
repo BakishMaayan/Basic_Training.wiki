@@ -12,3 +12,22 @@ To Destroy the machine run "vagrant destroy"
     ("centos/7_vagrantfile":https://github.com/BakishMaayan/Basic_Training/blob/master/Vagrant_Single_machine/substep2/Vagrantfile)
      Run the machine.
      Login into the machine and check it out.
+
+
+**Vagrant - Provider_Configuration**
+In the Vagrantfile change the config.vm.provider section and edit the "XXX","YYY" with the amount you want:
+
+      config.vm.provider "virtualbox" do |vb|
+    # Customize the amount of memory on the VM:
+     vb.memory = "XXX"
+     vb.cpus = "YYY"
+   end
+Run the machine and use the following commands to check the cpu and memory:
+1. top
+2. vmstat
+3. free -h
+4. cat /proc/cpuinfo | grep "cpu cores" 
+
+
+
+
