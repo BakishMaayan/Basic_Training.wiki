@@ -18,6 +18,7 @@ To Destroy the machine run "vagrant destroy"
 In the Vagrantfile change the config.vm.provider section and edit the "XXX","YYY" with the amount you want:
 
      config.vm.provider "virtualbox" do |vb|
+  
      vb.memory = "XXX"
      vb.cpus = "YYY"
    end
