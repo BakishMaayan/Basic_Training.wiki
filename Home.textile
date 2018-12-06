@@ -19,7 +19,7 @@ In the Vagrantfile change the config.vm.provider section and edit the "XXX","YYY
 
       config.vm.provider "virtualbox" do |vb|
     
-     *#* Customize the amount of memory on the VM:
+     .# Customize the amount of memory on the VM:
      vb.memory = "XXX"
      vb.cpus = "YYY"
    end
