@@ -17,10 +17,11 @@ To Destroy the machine run "vagrant destroy"
 **Vagrant - Provider_Configuration**
 In the Vagrantfile change the config.vm.provider section and edit the "XXX","YYY" with the amount you want:
 
-   config.vm.provider "virtualbox" do |vb| /n
+   config.vm.provider ""virtualbox" do |vb|
      vb.memory = "XXX"
      vb.cpus = "YYY"
    end
+
 Run the machine and use the following commands to check the cpu and memory:
 1. top
 2. vmstat
